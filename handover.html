@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Handover Pack | Webflow · Framer · Shopify Client Launch Docs</title>
+  <meta name="description" content="Stop writing client handover docs from scratch after every website launch. Preview the fictional Harbor Roast Coffee sample and download the free self-serve kit." />
+  <style>
+    :root { --bg:#0B0E14; --surface:#121722; --line:rgba(255,255,255,0.1); --gold:#DFBC7B; --teal:#62C3B7; --text:#F2EFE9; --muted:#A3AEC2; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(circle at 80% 0%,rgba(223,188,123,0.12),transparent 40%),var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif; line-height:1.58; }
+    .container { max-width:1080px; margin:0 auto; padding:0 22px; }
+    header { border-bottom:1px solid var(--line); background:rgba(11,14,20,0.85); }
+    .nav { height:62px; display:flex; align-items:center; justify-content:space-between; }
+    .brand { font-weight:800; color:var(--text); text-decoration:none; }
+    .nav a.link { color:var(--muted); text-decoration:none; font-size:14px; }
+    .hero { padding:54px 0 42px; display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:center; }
+    .pill { display:inline-block; font-size:12px; font-weight:700; letter-spacing:0.06em; padding:6px 12px; border-radius:999px; background:rgba(223,188,123,0.12); color:var(--gold); border:1px solid rgba(223,188,123,0.35); margin-bottom:16px; }
+    h1 { font-size:clamp(30px,4vw,44px); font-weight:800; line-height:1.15; letter-spacing:-0.025em; }
+    h1 span { color:var(--gold); }
+    p.lead { margin-top:16px; color:var(--muted); font-size:16px; }
+    .cta { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px; }
+    .btn { display:inline-flex; align-items:center; padding:11px 18px; border-radius:10px; font-weight:700; font-size:14px; text-decoration:none; border:1px solid transparent; }
+    .btn-gold { background:var(--gold); color:#111318; }
+    .btn-ghost { border-color:var(--line); color:var(--text); background:rgba(255,255,255,0.04); }
+    .vid { border-radius:16px; overflow:hidden; border:1px solid rgba(223,188,123,0.28); background:#000; }
+    .vid video { width:100%; display:block; aspect-ratio:16/9; }
+    section { padding:48px 0; border-top:1px solid var(--line); }
+    h2 { font-size:26px; font-weight:800; margin-bottom:10px; }
+    .sub { color:var(--muted); font-size:14.5px; margin-bottom:22px; }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+    .tab { padding:9px 14px; border-radius:9px; border:1px solid var(--line); background:var(--surface); color:var(--muted); cursor:pointer; font-weight:700; font-size:13px; }
+    .tab.active { border-color:var(--gold); color:var(--gold); background:rgba(223,188,123,0.12); }
+    .preview { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:24px; white-space:pre-wrap; font-size:14px; color:#E4E8F0; }
+    footer { padding:30px 0 48px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    @media (max-width:840px) { .hero { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="handover.html">Website Handover Pack</a>
+      <a class="link" href="index.html">← 한국어 엑셀 키트 홈</a>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero" style="border-top:none;">
+      <div>
+        <div class="pill">WEBFLOW · FRAMER · SHOPIFY STUDIOS</div>
+        <h1>Client launch docs,<br/><span>finished in 24 hours.</span></h1>
+        <p class="lead">Four structured, plain-English deliverables customized for your live build: Owner's Guide, Launch QA Checklist, Change-Request Form, and Client FAQ. Built as clean editable Markdown + ZIP.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href="downloads/Website_Handover_Pack_SelfServe_V1.zip" download>Download Free Self-Serve Pack (.zip)</a>
+          <a class="btn btn-ghost" href="#preview">Inspect Fictional Sample</a>
+        </div>
+      </div>
+      <div class="vid">
+        <video controls playsinline preload="metadata" poster="assets/exp001_handover_card.png">
+          <source src="assets/exp001_handover_promo_en.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <section id="preview">
+      <h2>Live Sample Preview — Harbor Roast Coffee (Fictional)</h2>
+      <p class="sub">Click each deliverable below to preview the exact structure included in the downloadable ZIP.</p>
+      <div class="tabs">
+        <button class="tab active" data-doc="guide">01 Owner's Guide</button>
+        <button class="tab" data-doc="qa">02 Launch QA Checklist</button>
+        <button class="tab" data-doc="change">03 Change-Request Form</button>
+        <button class="tab" data-doc="faq">04 Client FAQ</button>
+      </div>
+      <div class="preview" id="doc-view"></div>
+    </section>
+  </main>
+  <footer class="container">
+    <span>Sample built for fictional client Harbor Roast Coffee · Hypothesis pricing: $29 Self-Serve / $99 DFY (no checkout active yet)</span>
+    <a href="index.html" style="color:var(--teal);text-decoration:none;">Korean Storefront →</a>
+  </footer>
+  <script>
+    const DOCS = {
+      guide: `01 — OWNER'S GUIDE (Harbor Roast Coffee · Fictional Sample)\n\n• Editing Pages: Open Webflow/Framer Editor → click highlighted text or image blocks → Publish.\n• Image Guidelines: Hero banners 1920×1080 (< 300 KB WebP), product cards 800×800.\n• Updating Hours & Menu: Edit CMS collection "Locations" or "Roasts" — live pages sync automatically.\n• Access Boundaries: Never share main studio owner credentials; manage staff via Editor invites.`,
+      qa: `02 — LAUNCH QA CHECKLIST\n\n[✓] SSL active & HTTP → HTTPS redirects verified\n[✓] Mobile (390px), tablet (768px), desktop (1440px) layout checked\n[✓] Contact & wholesale forms deliver test submissions\n[✓] Favicon, OpenGraph social preview, meta titles & sitemap live\n[✓] Broken links (404) & old URL redirects verified\n[ ] Client final sign-off date & name: ______________________`,
+      change: `03 — CHANGE-REQUEST FORM (Prevents Scope Creep)\n\n• Request Type: [ ] Bug fix (within 14-day warranty)  [ ] New enhancement (quoted separately)\n• Target Page URL: __________________________________\n• Desired Change & Business Goal: ____________________\n• Priority: [ ] Urgent (site down)  [ ] Normal (3–5 business days)  [ ] Low\n• Approver Name & Email: _____________________________`,
+      faq: `04 — CLIENT FAQ\n\nQ. How long does Google indexing take after launch?\nA. Typically 3–14 days after sitemap submission in Search Console.\n\nQ. Who renews the domain and hosting plan?\nA. Both remain under your client account for full ownership. Enable auto-renew to prevent downtime.\n\nQ. How do I request a new landing page or seasonal promo banner?\nA. Submit Form 03 above so we can confirm scope, timeline, and quote before starting.`
+    };
+    const view = document.getElementById("doc-view");
+    view.textContent = DOCS.guide;
+    document.querySelectorAll(".tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        view.textContent = DOCS[btn.dataset.doc];
+      });
+    });
+  </script>
+</body>
+</html>

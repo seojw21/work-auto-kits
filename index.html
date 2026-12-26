@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>서아트 업무자동화 엑셀 키트 · PDF 표 엑셀 변환 | 매크로 ZERO</title>
+  <meta name="description" content="병의원 소모품 유효기간 자동발주, 시술 회차 리콜, 1인 매장 회차권 미수금 정산, 거래처 연체 관리 엑셀 양식 4종과 PDF·스캔 문서 엑셀 구조화 맞춤 서비스. 5개 항목 무료 샘플 즉시 다운로드." />
+  <meta property="og:title" content="서아트 업무자동화 엑셀 키트 · PDF 데이터 구조화" />
+  <meta property="og:description" content="매크로(VBA) 경고 없는 순수 수식 엑셀/구글시트 키트 4종. 브라우저에서 직접 계산해 보고 무료 샘플을 내려받으세요." />
+  <meta property="og:image" content="https://seojw21.github.io/work-auto-kits/assets/card_inventory.png" />
+  <meta property="og:url" content="https://seojw21.github.io/work-auto-kits/" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "서아트 업무자동화 엑셀 키트 4종",
+    "itemListElement": [
+      {"@type":"SoftwareApplication","position":1,"name":"병의원 소모품 유효기간 안전재고 자동발주 엑셀 양식","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS, Google Sheets","offers":{"@type":"Offer","price":"29000","priceCurrency":"KRW","url":"https://kmong.com/gig/994042"}},
+      {"@type":"SoftwareApplication","position":2,"name":"치과 피부과 한의원 시술 회차 리콜 재등록 관리 엑셀","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS, Google Sheets","offers":{"@type":"Offer","price":"29000","priceCurrency":"KRW","url":"https://kmong.com/gig/994162"}},
+      {"@type":"SoftwareApplication","position":3,"name":"1인 매장 뷰티샵 공방 PT 회차권 미수금 정산 엑셀","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS, Google Sheets","offers":{"@type":"Offer","price":"29000","priceCurrency":"KRW","url":"https://kmong.com/gig/994213"}},
+      {"@type":"SoftwareApplication","position":4,"name":"소상공인 프리랜서 거래처 청구 수금 미수금 연체 관리 엑셀","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS, Google Sheets","offers":{"@type":"Offer","price":"29000","priceCurrency":"KRW","url":"https://kmong.com/gig/994215"}}
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0B0E14;
+      --surface: #121722;
+      --surface-2: #171E2C;
+      --line: rgba(255,255,255,0.09);
+      --gold: #DFBC7B;
+      --gold-soft: rgba(223,188,123,0.14);
+      --teal: #62C3B7;
+      --teal-soft: rgba(98,195,183,0.14);
+      --red: #F87171;
+      --red-soft: rgba(248,113,113,0.16);
+      --amber: #FBBF24;
+      --amber-soft: rgba(251,191,36,0.16);
+      --text: #F2EFE9;
+      --muted: #A3AEC2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: radial-gradient(circle at 85% 0%, rgba(223,188,123,0.11), transparent 38%),
+                  radial-gradient(circle at 10% 25%, rgba(98,195,183,0.09), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(11,14,20,0.82);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px; gap: 16px;
+    }
+    .brand { font-weight: 800; letter-spacing: -0.02em; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+    .brand-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 12px var(--gold); }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      padding: 11px 18px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      cursor: pointer; border: 1px solid transparent; transition: 0.16s ease;
+    }
+    .btn-gold { background: var(--gold); color: #111318; }
+    .btn-gold:hover { filter: brightness(1.07); transform: translateY(-1px); }
+    .btn-ghost { background: rgba(255,255,255,0.05); color: var(--text); border-color: var(--line); }
+    .btn-ghost:hover { border-color: rgba(223,188,123,0.45); color: var(--gold); }
+    .btn-sm { padding: 8px 13px; font-size: 13px; }
+    .hero { padding: 56px 0 42px; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12.5px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+      border: 1px solid rgba(223,188,123,0.35); background: var(--gold-soft); color: var(--gold);
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(30px, 4.2vw, 46px); font-weight: 800; line-height: 1.18; letter-spacing: -0.03em; }
+    h1 span { color: var(--gold); }
+    .lead { margin-top: 16px; color: var(--muted); font-size: 16.5px; }
+    .hero-cta { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .trust-row { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); }
+    .video-box {
+      border-radius: 18px; overflow: hidden; border: 1px solid rgba(223,188,123,0.28);
+      background: #000; box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    }
+    .video-box video { width: 100%; display: block; aspect-ratio: 16/9; }
+    .video-cap { padding: 10px 14px; font-size: 12.5px; color: var(--muted); background: var(--surface); display: flex; justify-content: space-between; }
+    section { padding: 54px 0; border-top: 1px solid var(--line); }
+    .sec-head { margin-bottom: 26px; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+    .sec-head h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 800; letter-spacing: -0.02em; }
+    .sec-head p { color: var(--muted); font-size: 14.5px; margin-top: 6px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .tab-btn {
+      background: var(--surface); border: 1px solid var(--line); color: var(--muted);
+      padding: 10px 15px; border-radius: 10px; font-size: 13.5px; font-weight: 700; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--gold-soft); border-color: var(--gold); color: var(--gold); }
+    .sim-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 680px; }
+    th, td { padding: 10px 11px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: 0.02em; background: rgba(255,255,255,0.02); }
+    td input {
+      width: 100%; max-width: 128px; padding: 6px 8px; border-radius: 7px;
+      border: 1px solid rgba(255,255,255,0.16); background: var(--bg); color: var(--text);
+      font-size: 13px;
+    }
+    .badge { display: inline-block; padding: 4px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .b-red { background: var(--red-soft); color: var(--red); }
+    .b-amber { background: var(--amber-soft); color: var(--amber); }
+    .b-teal { background: var(--teal-soft); color: var(--teal); }
+    .msg-box {
+      margin-top: 18px; padding: 15px; border-radius: 12px; background: var(--bg);
+      border: 1px solid rgba(223,188,123,0.25);
+    }
+    .msg-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 10px; }
+    .msg-head strong { font-size: 13px; color: var(--gold); }
+    .msg-pre { white-space: pre-wrap; font-size: 13px; color: #DCE3EE; font-family: inherit; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .kit-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .kit-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; border-bottom: 1px solid var(--line); }
+    .kit-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+    .kit-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .status-tag { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--teal-soft); color: var(--teal); }
+    .status-tag.wait { background: var(--gold-soft); color: var(--gold); }
+    .kit-price { font-weight: 800; color: var(--gold); font-size: 16px; }
+    .kit-body h3 { font-size: 17px; font-weight: 800; margin-bottom: 7px; }
+    .kit-body p { font-size: 13.5px; color: var(--muted); flex: 1; }
+    .kit-actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .svc-card {
+      background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .svc-card h3 { font-size: 16.5px; font-weight: 800; }
+    .svc-card p { font-size: 13.5px; color: var(--muted); flex: 1; }
+    footer { padding: 34px 0 54px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .foot-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; align-items: center; }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding-top: 34px; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top"><span class="brand-dot"></span>서아트 업무자동화</a>
+      <nav class="nav-links">
+        <a href="#simulator">실시간 체험</a>
+        <a href="#kits">엑셀 키트 4종</a>
+        <a href="#services">맞춤 변환 (즉시 주문)</a>
+        <a href="handover.html">English Pack</a>
+      </nav>
+      <a class="btn btn-gold btn-sm" href="https://kmong.com/@%EC%84%9C%EC%95%84%ED%8A%B8" target="_blank" rel="noopener">크몽 안전결제·문의</a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" style="border-top:none;">
+      <div>
+        <div class="pill">매크로(VBA) ZERO · 엑셀 / 구글시트 완벽 호환</div>
+        <h1>수작업으로 확인하던 재고·회차·미수금,<br/><span>입력 즉시 자동 계산</span>하세요.</h1>
+        <p class="lead">병의원·1인 매장·소상공인을 위한 기성 엑셀 키트 4종과, 깨지는 PDF 표·스캔 문서 엑셀 구조화 맞춤 서비스를 운영합니다. 결제 전 5개 항목 무료 샘플을 바로 받아 직접 테스트해 보세요.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#simulator">브라우저에서 바로 체험하기</a>
+          <a class="btn btn-ghost" href="#services">지금 즉시 주문 가능한 서비스 보기</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ 보안 경고 없음(순수 수식)</span>
+          <span>✓ 무료 샘플 4종 즉시 다운로드</span>
+          <span>✓ 크몽 에스크로 안전결제</span>
+        </div>
+      </div>
+      <div class="video-box">
+        <video controls playsinline preload="metadata" poster="assets/kr_kmong_brand_keyframe.png">
+          <source src="assets/kr_kmong_promo_video_ko.mp4" type="video/mp4" />
+        </video>
+        <div class="video-cap">
+          <span>20초 핵심 기능 소개 (1080p)</span>
+          <span>실제 상품 카드 포함</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="simulator">
+      <div class="sec-head">
+        <div>
+          <h2>실시간 수식 시뮬레이터 (직접 숫자를 바꿔 보세요)</h2>
+          <p>아래 예시 수치를 수정하면 D-Day, 경고 상태, 카톡 안내 문구가 즉시 다시 계산됩니다. 정식 파일은 최대 200항목까지 확장되어 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="inventory">1. 병의원 소모품·유효기간</button>
+        <button class="tab-btn" data-tab="recall">2. 시술 회차·리콜 관리</button>
+        <button class="tab-btn" data-tab="shop">3. 뷰티샵·PT 회차권</button>
+        <button class="tab-btn" data-tab="ar">4. 거래처 청구·연체 관리</button>
+      </div>
+
+      <div class="sim-card" id="sim-panel"></div>
+    </section>
+
+    <section id="kits">
+      <div class="sec-head">
+        <div>
+          <h2>기성 엑셀 자동화 키트 4종</h2>
+          <p>샘플 포함판 + 실무 빈 양식 + 3분 사용 설명서 구성. 5개 항목 무료 샘플(.xlsx)은 로그인 없이 바로 내려받으실 수 있습니다.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+        <article class="kit-card">
+          <img src="assets/card_inventory.png" alt="병의원 소모품 유효기간 안전재고 자동발주 엑셀 양식" />
+          <div class="kit-body">
+            <div class="kit-top">
+              <span class="status-tag wait">크몽 심사중 (#994042)</span>
+              <span class="kit-price">29,000원</span>
+            </div>
+            <h3>병의원 소모품 유효기간·안전재고 자동발주 엑셀</h3>
+            <p>로트별 유효기간 D-Day 경고, 안전재고 미달 자동 감지, 부족 품목만 모은 카톡 도매상 발주 문구 자동 생성.</p>
+            <div class="kit-actions">
+              <a class="btn btn-gold btn-sm" href="downloads/Clinic_Inventory_Free_Sample_5Items.xlsx" download>무료 샘플 .xlsx 받기</a>
+              <a class="btn btn-ghost btn-sm" href="https://drive.google.com/file/d/1bqBlKB6fiJOEQhOacsKgDI8-xHWwsHyj/view?usp=sharing" target="_blank" rel="noopener">구글 드라이브</a>
+              <a class="btn btn-ghost btn-sm" href="https://kmong.com/@%EC%84%9C%EC%95%84%ED%8A%B8" target="_blank" rel="noopener">크몽 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kit-card">
+          <img src="assets/card_recall.png" alt="치과 피부과 한의원 시술 회차 리콜 재등록 관리 엑셀" />
+          <div class="kit-body">
+            <div class="kit-top">
+              <span class="status-tag wait">크몽 심사중 (#994162)</span>
+              <span class="kit-price">29,000원</span>
+            </div>
+            <h3>치과·피부과·한의원 시술 회차·리콜 재등록 엑셀</h3>
+            <p>방문 기록만 입력하면 잔여 회차 자동 차감, 잔여 1회 재등록 알림, 기한 도래 환자 리콜 카톡 문구 완성.</p>
+            <div class="kit-actions">
+              <a class="btn btn-gold btn-sm" href="downloads/Clinic_Recall_Free_Sample_5Items.xlsx" download>무료 샘플 .xlsx 받기</a>
+              <a class="btn btn-ghost btn-sm" href="https://drive.google.com/file/d/18bGATr7e5UVgXMyRsTut1ZsvtUdt7USh/view?usp=sharing" target="_blank" rel="noopener">구글 드라이브</a>
+              <a class="btn btn-ghost btn-sm" href="https://kmong.com/@%EC%84%9C%EC%95%84%ED%8A%B8" target="_blank" rel="noopener">크몽 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kit-card">
+          <img src="assets/card_shop.png" alt="1인 매장 뷰티샵 공방 PT 회차권 미수금 정산 엑셀" />
+          <div class="kit-body">
+            <div class="kit-top">
+              <span class="status-tag wait">크몽 심사중 (#994213)</span>
+              <span class="kit-price">29,000원</span>
+            </div>
+            <h3>1인 매장·뷰티샵·공방·PT 회차권·미수금 정산 엑셀</h3>
+            <p>수강권·회원권 잔여 횟수와 미납 잔금을 자동 정산하고, 만료 임박·재등록 안내 문자를 한 번에 생성합니다.</p>
+            <div class="kit-actions">
+              <a class="btn btn-gold btn-sm" href="downloads/Shop_Pass_Free_Sample_5Items.xlsx" download>무료 샘플 .xlsx 받기</a>
+              <a class="btn btn-ghost btn-sm" href="https://drive.google.com/file/d/1wD6nhEyqIkFqM3RRZ67X5Zhg_iZ1ijIi/view?usp=sharing" target="_blank" rel="noopener">구글 드라이브</a>
+              <a class="btn btn-ghost btn-sm" href="https://kmong.com/@%EC%84%9C%EC%95%84%ED%8A%B8" target="_blank" rel="noopener">크몽 문의</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="kit-card">
+          <img src="assets/card_ar.png" alt="소상공인 프리랜서 거래처 청구 수금 미수금 연체 관리 엑셀" />
+          <div class="kit-body">
+            <div class="kit-top">
+              <span class="status-tag wait">크몽 심사중 (#994215)</span>
+              <span class="kit-price">29,000원</span>
+            </div>
+            <h3>소상공인·프리랜서 거래처 청구·연체 관리 엑셀</h3>
+            <p>청구일·입금예정일만 적으면 미수 잔액과 연체 일수(D+N)를 자동 계산하고, 거래처별 정중한 입금 확인 문구를 만듭니다.</p>
+            <div class="kit-actions">
+              <a class="btn btn-gold btn-sm" href="downloads/SmallBiz_AR_Free_Sample_5Items.xlsx" download>무료 샘플 .xlsx 받기</a>
+              <a class="btn btn-ghost btn-sm" href="https://drive.google.com/file/d/1nzmyO4pjaETj2rDjG_41fAbGDVCYrhLs/view?usp=sharing" target="_blank" rel="noopener">구글 드라이브</a>
+              <a class="btn btn-ghost btn-sm" href="https://kmong.com/@%EC%84%9C%EC%95%84%ED%8A%B8" target="_blank" rel="noopener">크몽 문의</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="sec-head">
+        <div>
+          <h2>지금 바로 크몽에서 주문 가능한 맞춤 서비스 4종</h2>
+          <p>기성 양식 심사 기간에도 아래 4개 서비스는 크몽에서 즉시 결제·사전 테스트 상담이 가능합니다.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="svc-card">
+          <div class="kit-top"><span class="status-tag">판매중 (#813197)</span><span class="kit-price">39,000원~</span></div>
+          <h3>PDF 표 데이터를 엑셀로 변환해드립니다</h3>
+          <p>복사하면 깨지는 PDF 표·운임표·거래내역서를 검색과 필터가 되는 깔끔한 엑셀 행/열로 정리합니다.</p>
+          <a class="btn btn-gold btn-sm" href="https://kmong.com/gig/813197" target="_blank" rel="noopener">크몽 상품 보기 →</a>
+        </div>
+        <div class="svc-card">
+          <div class="kit-top"><span class="status-tag">판매중 (#825790)</span><span class="kit-price">49,000원~</span></div>
+          <h3>견적서·발주서·거래명세서를 엑셀로 통합해드립니다</h3>
+          <p>거래처마다 제각각인 문서 형식을 하나의 표준 엑셀 데이터베이스로 합쳐 월말 정산 시간을 줄입니다.</p>
+          <a class="btn btn-gold btn-sm" href="https://kmong.com/gig/825790" target="_blank" rel="noopener">크몽 상품 보기 →</a>
+        </div>
+        <div class="svc-card">
+          <div class="kit-top"><span class="status-tag">판매중 (#825813)</span><span class="kit-price">49,000원~</span></div>
+          <h3>이미지·스캔 문서를 엑셀 데이터로 변환해드립니다</h3>
+          <p>스캔본·사진으로 받은 표·영수증 내역을 수작업 오타 없이 검수된 엑셀 표로 구조화합니다.</p>
+          <a class="btn btn-gold btn-sm" href="https://kmong.com/gig/825813" target="_blank" rel="noopener">크몽 상품 보기 →</a>
+        </div>
+        <div class="svc-card">
+          <div class="kit-top"><span class="status-tag">판매중 (#825743)</span><span class="kit-price">79,000원~</span></div>
+          <h3>엑셀·PDF 반복업무를 자동화해드립니다</h3>
+          <p>매주·매달 반복되는 취합·정리·발주·보고서 작업을 고객 업무 환경에 맞춘 자동 구조로 제작합니다.</p>
+          <a class="btn btn-gold btn-sm" href="https://kmong.com/gig/825743" target="_blank" rel="noopener">크몽 상품 보기 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <div>© 2026 서아트 업무자동화 · 모든 거래는 <a href="https://kmong.com/@%EC%84%9C%EC%95%84%ED%8A%B8" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline;">크몽 안전결제</a>로 진행됩니다.</div>
+      <div><a href="handover.html" style="color:var(--teal);">Global Website Handover Pack (EN) →</a></div>
+    </div>
+  </footer>
+
+  <script>
+    const today = new Date();
+    const isoPlus = (days) => {
+      const d = new Date(today.getTime() + days * 86400000);
+      return d.toISOString().slice(0, 10);
+    };
+    const diffDays = (iso) => {
+      const t = new Date(iso + "T00:00:00");
+      const base = new Date(today.toISOString().slice(0, 10) + "T00:00:00");
+      return Math.round((t - base) / 86400000);
+    };
+    const won = (n) => Number(n || 0).toLocaleString("ko-KR") + "원";
+
+    const state = {
+      tab: "inventory",
+      inventory: [
+        { name: "1회용 주사기 5cc (박스)", stock: 2, safe: 6, exp: isoPlus(18), unit: 12000 },
+        { name: "멸균 거즈 10x10", stock: 8, safe: 5, exp: isoPlus(95), unit: 8500 },
+        { name: "니트릴 글러브 M", stock: 3, safe: 4, exp: isoPlus(12), unit: 9800 }
+      ],
+      recall: [
+        { name: "김OO 님 (레이저 토닝)", total: 10, used: 9, nextDate: isoPlus(5) },
+        { name: "박OO 님 (스케일링 정기)", total: 1, used: 0, nextDate: isoPlus(-2) },
+        { name: "이OO 님 (한방 추나)", total: 10, used: 4, nextDate: isoPlus(21) }
+      ],
+      shop: [
+        { name: "최OO 회원 (PT 20회권)", total: 20, used: 19, price: 1200000, paid: 900000 },
+        { name: "정OO 고객 (젤네일 5회)", total: 5, used: 2, price: 300000, paid: 300000 },
+        { name: "한OO 회원 (공방 정규)", total: 8, used: 7, price: 480000, paid: 400000 }
+      ],
+      ar: [
+        { client: "(주)하늘유통", amount: 1650000, paid: 650000, due: isoPlus(-7) },
+        { client: "모던디자인랩", amount: 880000, paid: 880000, due: isoPlus(-2) },
+        { client: "새봄상사", amount: 550000, paid: 0, due: isoPlus(4) }
+      ]
+    };
+
+    function copyText(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard?.writeText(el.innerText);
+      const btn = document.getElementById("copy-btn");
+      if (btn) { btn.innerText = "복사 완료 ✓"; setTimeout(() => { btn.innerText = "문구 복사"; }, 1600); }
+    }
+
+    function renderSim() {
+      const panel = document.getElementById("sim-panel");
+      if (state.tab === "inventory") {
+        const orderLines = [];
+        const rows = state.inventory.map((r, i) => {
+          const d = diffDays(r.exp);
+          const needOrder = Math.max(0, r.safe - r.stock);
+          let badge = '<span class="badge b-teal">정상</span>';
+          if (d <= 0) badge = '<span class="badge b-red">만료</span>';
+          else if (needOrder > 0) badge = `<span class="badge b-red">발주 필요 (+${needOrder})</span>`;
+          else if (d <= 30) badge = `<span class="badge b-amber">임박 D-${d}</span>`;
+          if (needOrder > 0) orderLines.push(`- ${r.name}: ${needOrder}개 발주 요청`);
+          return `<tr>
+            <td><strong>${r.name}</strong></td>
+            <td><input type="number" min="0" value="${r.stock}" data-t="inventory" data-i="${i}" data-k="stock" /></td>
+            <td><input type="number" min="0" value="${r.safe}" data-t="inventory" data-i="${i}" data-k="safe" /></td>
+            <td><input type="date" value="${r.exp}" data-t="inventory" data-i="${i}" data-k="exp" /></td>
+            <td>D${d >= 0 ? "-" + d : "+" + Math.abs(d)}</td>
+            <td>${badge}</td>
+          </tr>`;
+        }).join("");
+        const msg = orderLines.length
+          ? `[소모품 발주 요청]\n안녕하세요. 아래 품목 발주 부탁드립니다.\n${orderLines.join("\n")}\n확인 후 출고 일정 회신 부탁드립니다.`
+          : "현재 발주가 필요한 부족 품목이 없습니다.";
+        panel.innerHTML = `<div class="table-wrap"><table><thead><tr><th>품목명</th><th>현재고</th><th>안전재고</th><th>유효기간</th><th>D-Day</th><th>자동 상태</th></tr></thead><tbody>${rows}</tbody></table></div>
+          <div class="msg-box"><div class="msg-head"><strong>자동 생성 · 카톡 도매상 발주 문구</strong><button id="copy-btn" class="btn btn-ghost btn-sm" onclick="copyText('sim-msg')">문구 복사</button></div><pre id="sim-msg" class="msg-pre">${msg}</pre></div>`;
+      } else if (state.tab === "recall") {
+        const recallLines = [];
+        const rows = state.recall.map((r, i) => {
+          const rem = Math.max(0, r.total - r.used);
+          const d = diffDays(r.nextDate);
+          let badge = '<span class="badge b-teal">정상</span>';
+          if (d <= 0) badge = `<span class="badge b-red">리콜 도래 (D+${Math.abs(d)})</span>`;
+          else if (rem <= 1) badge = '<span class="badge b-amber">잔여 1회 재등록</span>';
+          if (d <= 7 || rem <= 1) recallLines.push(`- ${r.name}: 잔여 ${rem}회 / 예정일 ${r.nextDate}`);
+          return `<tr>
+            <td><strong>${r.name}</strong></td>
+            <td><input type="number" min="1" value="${r.total}" data-t="recall" data-i="${i}" data-k="total" /></td>
+            <td><input type="number" min="0" value="${r.used}" data-t="recall" data-i="${i}" data-k="used" /></td>
+            <td><input type="date" value="${r.nextDate}" data-t="recall" data-i="${i}" data-k="nextDate" /></td>
+            <td>${rem}회</td>
+            <td>${badge}</td>
+          </tr>`;
+        }).join("");
+        const msg = recallLines.length
+          ? `[오늘의 리콜 · 재등록 대상 안내]\n안녕하세요, 예약/재등록 안내 차 연락드립니다.\n${recallLines.join("\n")}\n편하신 일정 회신해 주시면 바로 잡아드리겠습니다.`
+          : "7일 이내 리콜·재등록 대상이 없습니다.";
+        panel.innerHTML = `<div class="table-wrap"><table><thead><tr><th>환자·시술명</th><th>총 회차</th><th>사용 회차</th><th>다음 연락일</th><th>잔여</th><th>자동 상태</th></tr></thead><tbody>${rows}</tbody></table></div>
+          <div class="msg-box"><div class="msg-head"><strong>자동 생성 · 카톡 리콜 안내 문구</strong><button id="copy-btn" class="btn btn-ghost btn-sm" onclick="copyText('sim-msg')">문구 복사</button></div><pre id="sim-msg" class="msg-pre">${msg}</pre></div>`;
+      } else if (state.tab === "shop") {
+        const lines = [];
+        const rows = state.shop.map((r, i) => {
+          const rem = Math.max(0, r.total - r.used);
+          const unpaid = Math.max(0, r.price - r.paid);
+          let badge = '<span class="badge b-teal">정상</span>';
+          if (unpaid > 0) badge = `<span class="badge b-red">미수 ${won(unpaid)}</span>`;
+          else if (rem <= 1) badge = '<span class="badge b-amber">재등록 안내</span>';
+          if (unpaid > 0 || rem <= 1) lines.push(`- ${r.name}: 잔여 ${rem}회 / 미수금 ${won(unpaid)}`);
+          return `<tr>
+            <td><strong>${r.name}</strong></td>
+            <td><input type="number" min="1" value="${r.total}" data-t="shop" data-i="${i}" data-k="total" /></td>
+            <td><input type="number" min="0" value="${r.used}" data-t="shop" data-i="${i}" data-k="used" /></td>
+            <td><input type="number" step="10000" value="${r.price}" data-t="shop" data-i="${i}" data-k="price" /></td>
+            <td><input type="number" step="10000" value="${r.paid}" data-t="shop" data-i="${i}" data-k="paid" /></td>
+            <td>${badge}</td>
+          </tr>`;
+        }).join("");
+        const msg = lines.length
+          ? `[회원권 잔여 · 정산 안내]\n안녕하세요! 이용 중인 회원권 현황 안내드립니다.\n${lines.join("\n")}\n다음 방문 시 편하게 확인 부탁드립니다.`
+          : "안내가 필요한 회원권이나 미수금이 없습니다.";
+        panel.innerHTML = `<div class="table-wrap"><table><thead><tr><th>회원·수강권</th><th>총 횟수</th><th>차감</th><th>결제 금액</th><th>납부 완료</th><th>자동 상태</th></tr></thead><tbody>${rows}</tbody></table></div>
+          <div class="msg-box"><div class="msg-head"><strong>자동 생성 · 매장 회원 안내 문구</strong><button id="copy-btn" class="btn btn-ghost btn-sm" onclick="copyText('sim-msg')">문구 복사</button></div><pre id="sim-msg" class="msg-pre">${msg}</pre></div>`;
+      } else {
+        const lines = [];
+        const rows = state.ar.map((r, i) => {
+          const unpaid = Math.max(0, r.amount - r.paid);
+          const d = diffDays(r.due);
+          let badge = '<span class="badge b-teal">수금 완료</span>';
+          if (unpaid > 0 && d < 0) badge = `<span class="badge b-red">연체 D+${Math.abs(d)}</span>`;
+          else if (unpaid > 0) badge = `<span class="badge b-amber">입금 대기 (D-${d})</span>`;
+          if (unpaid > 0) lines.push(`- ${r.client}: 미수 잔액 ${won(unpaid)} (예정일 ${r.due})`);
+          return `<tr>
+            <td><strong>${r.client}</strong></td>
+            <td><input type="number" step="10000" value="${r.amount}" data-t="ar" data-i="${i}" data-k="amount" /></td>
+            <td><input type="number" step="10000" value="${r.paid}" data-t="ar" data-i="${i}" data-k="paid" /></td>
+            <td><input type="date" value="${r.due}" data-t="ar" data-i="${i}" data-k="due" /></td>
+            <td>${won(unpaid)}</td>
+            <td>${badge}</td>
+          </tr>`;
+        }).join("");
+        const msg = lines.length
+          ? `[청구 · 입금 일정 확인 안내]\n안녕하세요, 세금계산서/청구 건 입금 일정 확인차 정중히 연락드립니다.\n${lines.join("\n")}\n이미 입금하셨다면 말씀 부탁드리며, 확인 후 회신 부탁드립니다.`
+          : "모든 청구 건의 수금이 완료되었습니다.";
+        panel.innerHTML = `<div class="table-wrap"><table><thead><tr><th>거래처</th><th>청구 금액</th><th>수금 완료</th><th>입금 예정일</th><th>미수 잔액</th><th>자동 상태</th></tr></thead><tbody>${rows}</tbody></table></div>
+          <div class="msg-box"><div class="msg-head"><strong>자동 생성 · 거래처 입금 확인 문구</strong><button id="copy-btn" class="btn btn-ghost btn-sm" onclick="copyText('sim-msg')">문구 복사</button></div><pre id="sim-msg" class="msg-pre">${msg}</pre></div>`;
+      }
+
+      panel.querySelectorAll("input").forEach((inp) => {
+        inp.addEventListener("change", (e) => {
+          const { t, i, k } = e.target.dataset;
+          const v = e.target.type === "number" ? Number(e.target.value) : e.target.value;
+          state[t][Number(i)][k] = v;
+          renderSim();
+        });
+      });
+    }
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.tab = btn.dataset.tab;
+        renderSim();
+      });
+    });
+
+    renderSim();
+  </script>
+</body>
+</html>

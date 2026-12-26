@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seojw21.github.io/work-auto-kits/sitemap.xml
